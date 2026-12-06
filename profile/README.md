@@ -6,7 +6,7 @@ YEOXI is a small software studio in Tvedestrand, Norway. We make consumer apps, 
 
 ### What we are building
 
-- **Dagsbudsjett** — an offline-first daily budgeting app for Android, coming soon to Google Play
+- **Dagsbudsjett** — an offline-first daily budgeting app for Android, [now on Google Play](https://play.google.com/store/apps/details?id=com.yeoxi.dagsbudsjett): no account, no ads, no tracking
 - An **enterprise PC dashboard** for larger companies (smaller home and private editions a possible later option), plus focused web tools
 
 ### Contact
